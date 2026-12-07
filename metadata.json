@@ -1,0 +1,6 @@
+{
+  "name": "HasWave",
+  "description": "Home Assistant için yerel Wi-Fi ve uzaktan Nabu Casa otomatik geçiş destekli akıllı ev kontrol uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

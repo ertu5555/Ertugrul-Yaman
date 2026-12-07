@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">HasWave</string>
+    <string name="app_subtitle">Akıllı Ev Kontrol Merkezi</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Kontrol</string>
+    <string name="nav_devices">Cihazlar</string>
+    <string name="nav_web_panel">Web Panel</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_title">HasWave Kurulumu</string>
+    <string name="setup_description">Evde Wi-Fi üzerinden yerel IP\'ye, dışarıdayken otomatik olarak Nabu Casa uzaktan adresine bağlanır.</string>
+    <string name="label_local_url">Ev İçi Adres</string>
+    <string name="hint_local_url">http://192.168.1.100:8123</string>
+    <string name="label_remote_url">Uzaktan Adres (Nabu Casa)</string>
+    <string name="hint_remote_url">https://ornek.ui.nabu.casa</string>
+    <string name="label_api_token">API Token (Uzun Ömürlü Erişim Anahtarı)</string>
+    <string name="hint_api_token">eyJhbGciOiJIUzI1NiIs...</string>
+    <string name="btn_save_and_start">Kaydet ve Başlat</string>
+    <string name="btn_test_connection">Bağlantıyı Test Et</string>
+    <string name="setup_guide_title">API Token Nasıl Alınır?</string>
+    <string name="setup_guide_body">1. Home Assistant arayüzünde sol alttaki profilinize dokunun.\n2. Güvenlik (Security) sekmesine gidin.\n3. En alttaki Uzun Ömürlü Erişim Anahtarları bölümünden Yeni Anahtar Oluştur deyin ve kopyalayın.</string>
+    <string name="error_urls_empty">En az bir Ev İçi veya Uzaktan adres girmelisiniz.</string>
+    <string name="error_token_empty">Lütfen Home Assistant API Token anahtarınızı girin.</string>
+    <string name="error_invalid_url">Adres http:// veya https:// ile başlamalıdır.</string>
+
+    <!-- Connection Status -->
+    <string name="status_local_wifi">Ev İçi Wi-Fi</string>
+    <string name="status_remote_nabu">Nabu Casa Uzaktan</string>
+    <string name="status_connecting">Bağlanıyor...</string>
+    <string name="status_disconnected">Bağlantı Yok</string>
+    <string name="btn_retry">Yeniden Dene</string>
+    <string name="btn_open_settings">Bağlantı Ayarları</string>
+
+    <!-- Dashboard & Devices -->
+    <string name="section_scenes">Hızlı Sahneler</string>
+    <string name="section_favorites">Favorilerim</string>
+    <string name="section_controls">Hızlı Kontrol</string>
+    <string name="section_sensors">Ev Sensörleri</string>
+    <string name="search_placeholder">Cihaz, oda veya entity_id ara...</string>
+    <string name="empty_devices_title">Gösterilecek Cihaz Bulunamadı</string>
+    <string name="empty_devices_desc">Filtreyi değiştirin veya bağlantıyı yenileyin.</string>
+
+    <!-- Settings -->
+    <string name="settings_connection_title">Bağlantı Bilgileri</string>
+    <string name="settings_routing_title">Bağlantı Önceliği</string>
+    <string name="routing_auto">Otomatik (Wi-Fi → Nabu Casa)</string>
+    <string name="routing_local">Sadece Ev İçi (Yerel)</string>
+    <string name="routing_remote">Sadece Uzaktan (Nabu Casa)</string>
+    <string name="settings_refresh_title">Otomatik Yenileme Aralığı</string>
+    <string name="btn_save_changes">Değişiklikleri Kaydet</string>
+    <string name="btn_reset_config">Kurulumu Sıfırla</string>
+
+    <!-- Web Panel -->
+    <string name="web_panel_reload">Sayfayı Yenile</string>
+    <string name="web_panel_open_external">Tarayıcıda Aç</string>
+    <string name="web_panel_no_url">Aktif Home Assistant adresi bulunamadı. Lütfen bağlantı ayarlarını kontrol edin.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_refresh">Durumları yenile</string>
+    <string name="cd_toggle_password">Token görünürlüğünü değiştir</string>
+    <string name="cd_favorite">Favorilere ekle veya çıkar</string>
+    <string name="cd_back">Geri dön</string>
+</resources>

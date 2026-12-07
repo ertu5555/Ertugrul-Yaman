@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Bold stylized smart house silhouette centered inside the 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M54,28 L29,48.5 C27.8,49.5 28.5,51.5 30.1,51.5 L35,51.5 L35,74 C35,76.2 36.8,78 39,78 L69,78 C71.2,78 73,76.2 73,74 L73,51.5 L77.9,51.5 C79.5,51.5 80.2,49.5 79,48.5 Z" />
+
+    <!-- Carved inner oceanic cavity to hold the HasWave dual-wave emblem -->
+    <path
+        android:fillColor="#0E2847"
+        android:pathData="M41.5,50 L66.5,50 L66.5,72 L41.5,72 Z" />
+
+    <!-- Lower bright electric cyan wave crest inside home -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M41.5,64.5 C46.5,60 51.5,60 54,63.5 C56.5,67 61.5,67 66.5,62.5 L66.5,72 L41.5,72 Z" />
+
+    <!-- Upper glowing signal arc inside home -->
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M44.5,57.5 C49.5,52.5 58.5,52.5 63.5,57.5 L60.8,60.2 C57.2,56.6 50.8,56.6 47.2,60.2 Z" />
+
+    <!-- Warm amber smart pulse dot at peak -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M54,39.5 A3.5,3.5 0 1,0 54,46.5 A3.5,3.5 0 1,0 54,39.5 Z" />
+</vector>
